@@ -1,0 +1,16 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<h2>ДОБРО ПОЖАЛОВАТЬ В КОФЕВУРГ!</h2>
+<p>Лучший кофе в городе</p>
+
+{% if promotion %}
+<div class="promotion">
+    <h3>АКЦИЯ НЕДЕЛИ:</h3>
+    <p>{{ promotion.description }}</p>
+    <p><strong>{{ promotion.price }} руб.</strong></p>
+</div>
+{% endif %}
+
+<a href="/preorder/" class="btn">Сделать предзаказ</a>
+{% endblock %}

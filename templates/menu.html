@@ -1,0 +1,25 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<h1>МЕНЮ</h1>
+
+{% for category, products in category_products.items %}
+<div class="menu-category">
+    <h2>{{ category.name }}</h2>
+    <div class="products-grid">
+        {% for product in products %}
+        <div class="product-card">
+            {% if product.image %}
+            <img src="{{ product.image.url }}" alt="{{ product.name }}">
+            {% endif %}
+            <h3>{{ product.name }}</h3>
+            <p>{{ product.description|default:"" }}</p>
+            <div class="price">{{ product.price }} руб.</div>
+        </div>
+        {% endfor %}
+    </div>
+</div>
+{% empty %}
+<p>Меню временно недоступно</p>
+{% endfor %}
+{% endblock %}

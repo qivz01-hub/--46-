@@ -1,0 +1,28 @@
+
+.dashboard .module table th {
+    width: 100%;
+}
+
+.module h2, .module caption, .inline-group h2 {
+    background: #8B4513;
+}
+
+#header {
+    background: #8B4513;
+}
+
+#branding h1 {
+    color: white;
+}
+
+div.breadcrumbs {
+    background: #A0522D;
+}
+
+.button, input[type=submit], input[type=button], .submit-row input, a.button {
+    background: #8B4513;
+}
+
+.button:hover, input[type=submit]:hover, input[type=button]:hover {
+    background: #A0522D;
+}
